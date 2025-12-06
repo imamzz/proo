@@ -1,0 +1,8 @@
+import { Role } from '@prisma/client';
+
+export interface AuthUser {
+  id: number;
+  email: string;
+  username: string;
+  role: Role;
+}
